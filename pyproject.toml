@@ -1,0 +1,6 @@
+[project]
+name = "rope-harmonics-lab"
+version = "0.1.0"
+description = "Toy simulation of predictable output harmonics when key quantization breaks RoPE shift invariance: quantizer-symmetry selection rules, frame change, aliasing"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
